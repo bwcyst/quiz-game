@@ -1,0 +1,15 @@
+# AI Rules for this Project
+
+## General Behavior
+- Always answer in Traditional Chinese (繁體中文).
+- All artifacts (plans, tasks, docs) must be in Traditional Chinese.
+- Be concise.
+
+## Coding Standards
+- Use Arrow Functions.
+- Prefer `const` over `let`.
+- Use Tailwind CSS for styling.
+
+## Project Specifics
+- This is a Vue 3 + Vite project.
+- Firebase is used for backend.
